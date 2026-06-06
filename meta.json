@@ -1,0 +1,19 @@
+{
+  "name": "Lingo Challenge",
+  "description": "Interactive language learning word game — translate English words into Spanish, French, German, Japanese, or Italian",
+  "tech": ["node", "vite", "vanilla-js"],
+  "stack": "frontend-only",
+  "audience": "global",
+  "ui": "mobile-first",
+  "features": [
+    "200+ word vocabulary across 5 languages",
+    "Timed mode (30s per question)",
+    "Streak counter with animations",
+    "Score with celebration effects",
+    "Sound effects via Web Audio API",
+    "Confetti particles on correct answers",
+    "Card-flip animations",
+    "Per-language gradient themes",
+    "Session stats screen"
+  ]
+}
